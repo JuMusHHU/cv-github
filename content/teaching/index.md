@@ -24,8 +24,6 @@ sections:
 
       **Interdisciplinary and applied teaching:** The Linguistics of Legal English, Language of Conflict, Corporate Communication, and The Language of Public Relations.
 
-      [Download the chronological course catalogue (PDF)](/uploads/course-catalogue.pdf).
-
       ## Teaching approach
 
       I introduce theoretical concepts through authentic language data and make empirical research accessible from the beginning of students’ studies. Advanced courses increasingly involve independent research projects, from study design and data collection to analysis and presentation. I integrate corpus resources, experiment-building tools, Praat, R and RStudio in my teaching.
