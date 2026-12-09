@@ -23,7 +23,7 @@ sections:
       - [Cross-linguistic influences on spelling](/projects/l2-spelling/)
       - [Variation in inflectional marking](/projects/inflectional-variation/) — in development.
 
-      ## Lexical representation and computational modelling
+      ## Lexical representation and computational modeling
 
       My research examines the organisation of the mental lexicon, including the extent to which orthographic and phonological representations interact. I use discriminative learning to model linguistic knowledge emerging from experience and experiments to test the predictions of computational models.
 
@@ -42,7 +42,7 @@ sections:
 
       ## Methods
 
-      My empirical toolkit includes corpus linguistics, online behavioural experiments, keystroke logging, acoustic analysis, quantitative modelling (including mixed-effects regression and generalised additive models) and discriminative learning. I am committed to open and reproducible research.
+      My empirical toolkit includes corpus linguistics, online behavioural experiments, keystroke logging, acoustic analysis, quantitative modeling (including mixed-effects regression and generalised additive models) and discriminative learning. I am committed to open and reproducible research.
 
       [Research funding and academic service](/cv/) · [Publications](/publications/)
   design:
