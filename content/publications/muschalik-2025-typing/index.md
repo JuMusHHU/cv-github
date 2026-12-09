@@ -12,5 +12,15 @@ authors:
   - Dominic Schmitz
   - Akhilesh Kakolu Ramarao
   - Dinah Baer-Henney
+tags:
+  - Written language production
+  - Spoken language production
+  - Cross-modal language processing
+  - Morphological processing
+  - Typing
+  - Keystroke logging
+  - Psycholinguistics
+  - Replication
+
 featured: false
 ---

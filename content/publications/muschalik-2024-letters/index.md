@@ -11,5 +11,17 @@ abstract: "The present article describes a modified and extended replication of 
 authors:
   - Julia Muschalik
   - Gero Kunter
+tags:
+  - Spoken language production
+  - Cross-modal language processing
+  - Orthography
+  - Phonology
+  - Phonetics
+  - Acoustic duration
+  - Lexical representation
+  - Corpus linguistics
+  - Psycholinguistics
+  - Replication
+
 featured: false
 ---
