@@ -8,5 +8,14 @@ publication:
 abstract: ""
 authors:
   - me
+tags:
+  - Pragmatics
+  - Speech acts
+  - Threatening
+  - Conflictive communication
+  - Forensic linguistics
+  - Language and law
+  - Performativity
+
 featured: false
 ---
