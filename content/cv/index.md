@@ -31,7 +31,7 @@ sections:
 
       ## Awards and academic service
 
-      - **2018:** HEINE-FRAU Award for special social and professional commitment, HHU Central Equal Opportunities Office.
+      - **2018:** HEINE-FRAU Award for special social and professional commitment, HHU Central Equal Opportunities Office.[Award documentation (PDF)](https://www.hhu.de/fileadmin/redaktion/Oeffentliche_Medien/Vertretungen_und_Beauftragte/Gleichstellungsbeauftragte/Bilder/Aktuelles/Heine-Frau_Heine-Mann_2018.pdf#page=30).
       - **2026:** Co-editor, special issue *When structure leaks across modalities: Evidence from written and spoken language*, *Zeitschrift für Sprachwissenschaft* (in preparation).
       - **2026:** Co-organiser, DGfS workshop AG2 *Tracing Patterns Across Modalities* (Trier).
       - **2026:** Institute board, English and American Studies, HHU Düsseldorf.
