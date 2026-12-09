@@ -43,8 +43,8 @@ sections:
 
       ## Methods and tools
 
-      **Statistical analysis and computational modelling**  
-      Regression modelling, mixed-effects models, generalised additive models (GAMs), Bayesian modelling, discriminative learning
+      **Statistical analysis and computational modeling**  
+      Regression modeling, mixed-effects models, generalised additive models (GAMs), Bayesian modeling, discriminative learning
 
       **Experimental research**  
       Behavioural experiments, keystroke logging, acoustic analysis, experimental design and stimulus development
