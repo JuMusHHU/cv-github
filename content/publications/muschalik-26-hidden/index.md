@@ -7,5 +7,16 @@ abstract: "English orthography encodes morphological structure, yet how spellers
 authors:
   - Julia Muschalik
   - Dominic Schmitz
+tags:
+  - Written language production
+  - Morphological processing
+  - Morphographic spelling
+  - Orthography
+  - Experience-based learning
+  - Discriminative learning
+  - Computational modelling
+  - Literacy
+  - Psycholinguistics
+
 featured: false
 ---
