@@ -1,0 +1,51 @@
+---
+title: Teaching
+type: landing
+sections:
+- block: markdown
+  content:
+    title: Teaching
+    text: |-
+      I aim to equip students with a sound understanding of language as a system, a cognitive faculty and a means of social interaction. Research-based learning is central to my teaching: students learn to formulate research questions, work with linguistic data, evaluate evidence and develop their own empirical projects.
+
+      Since 2010, I have taught 35 BA- and MA-level courses at Heinrich Heine University Düsseldorf, ranging from large introductory lectures to advanced project-based seminars and methods workshops.
+
+      ## Current teaching
+
+      **Winter 2026/27:** Multimodal Pragmatics (seminar).
+
+      ## Teaching portfolio
+
+      **Foundations:** Introduction to English Language and Linguistics (Structure and Use), Syntax, Semantics, English Morpho-Syntax, Middle English and Word-Formation.
+
+      **Research-oriented seminars:** Psycholinguistics, Morphology in Writing, Exploring the Spell–Speech Connection, First Words and Foreign Accents, Experimental Pragmatics and Multimodal Pragmatics.
+
+      **Methods:** Statistics for Beginners, empirical research methods, and introductory statistics workshops for applied linguists at BAEL (University of Bonn).
+
+      **Interdisciplinary and applied teaching:** The Linguistics of Legal English, Language of Conflict, Corporate Communication, and The Language of Public Relations.
+
+      [Download the chronological course catalogue (PDF)](/uploads/course-catalogue.pdf).
+
+      ## Teaching approach
+
+      I introduce theoretical concepts through authentic language data and make empirical research accessible from the beginning of students’ studies. Advanced courses increasingly involve independent research projects, from study design and data collection to analysis and presentation. I integrate corpus resources, experiment-building tools, Praat, R and RStudio in my teaching.
+
+      Methodological and digital literacy are particularly important in the context of generative AI. Students need to understand the assumptions and limitations of analytical procedures and critically evaluate their results, rather than treating methods as a black box. I aim to create an inclusive learning environment with transparent expectations and individual academic support.
+
+      ## Supervision
+
+      I supervise empirical BA and MA projects in English linguistics. My supervision experience currently includes 22 BA/MA theses as of August 2026. Research-based seminars have provided the starting point for several student research projects and final theses.
+
+      ## Teaching innovation and professional development
+
+      I co-developed two interdisciplinary projects supported by the HHU Teaching Innovation Fund with Heidrun Dorgeloh and Ingrid-Charlotte Wolter:
+
+      - *English Language, Literature, and Culture in Professional Domains* (2013–2015).
+      - *The Marketplace of Words: Linguistics, Literature, and your Career* (2015–2016).
+
+      I have completed training in professional teaching competence for higher education and multimedia e-learning, and regularly take part in teaching-development workshops and peer observations.
+
+      In 2018, I received the **HEINE-FRAU Award** from the Central Equal Opportunities Office at HHU following a student nomination recognising my commitment to teaching, mentoring and the professional relevance of my courses.
+  design:
+    columns: '1'
+---
