@@ -1,3 +1,4 @@
 ---
-title: Projects
+title: Research projects
+view: compact
 ---
