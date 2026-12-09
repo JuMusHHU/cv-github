@@ -3,82 +3,76 @@ title: ''
 summary: ''
 date: 2026-06-23
 type: landing
-
 sections:
-  - block: resume-biography-3
-    content:
-      username: me
-      text: |-
-        I am a postdoctoral researcher in English Linguistics at the [Department of English and American Studies](https://www.anglistik3.hhu.de/) at Heinrich Heine University Düsseldorf, where I previously served as Acting Professor. My research explores how different types of linguistic knowledge shape language production and processing, and how language use, in turn, shapes linguistic knowledge.
-      button:
-        text: View University Profile
-        url: https://www.anglistik3.hhu.de/en/faculty/staff/dr-julia-muschalik
-      headings:
-        about: 'About Me'
-        education: 'Education'
-        interests: 'Research Interests'
-    design:
-      background:
-        gradient_mesh:
-          enable: true
-      name:
-        size: md
-      avatar:
-        size: medium
-        shape: circle
-  - block: markdown
-    content:
-      title: 'My Research'
-      subtitle: ''
-      text: |-
-        My work examines written language production and the relationship between writing and speech, including the interaction of phonological, orthographic, and morphological information across modalities. I also work on empirical pragmatics and, more recently, multimodal communication. Methodologically, I combine experimental, corpus-based, and quantitative approaches.
-    design:
-      columns: '1'
-  - block: content-collection
-    content:
-      title: Recent Publications
-      text: ''
-      filters:
-        folders:
-          - publications
-        exclude_featured: false
-    design:
-      view: citation
-  - block: content-collection
-    id: talks
-    content:
-      title: Recent & Upcoming Talks
-      filters:
-        folders:
-          - events
-    design:
-      view: card
-  - block: content-collection
-    id: projects
-    content:
-      title: Projects
-      filters:
-        folders:
-          - projects
-    design:
-      view: article-grid
-      columns: 2
-  - block: markdown
-    id: teaching
-    content:
-      title: 'Teaching'
-      subtitle: ''
-      text: |-
-        Since 2010, I have taught a wide range of BA- and MA-level courses on both micro- and macro-linguistic topics, as well as methodological developments and issues. I have successfully supervised a number of BA- and MA-theses.
+- block: resume-biography-3
+  content:
+    username: me
+    text: |-
+      I am a postdoctoral researcher in English Linguistics at [Heinrich Heine University Düsseldorf](https://www.anglistik3.hhu.de/), where I served as Acting Professor of English Language and Linguistics (W3) from April to September 2026.
 
-        **Current courses (Summer 2026):**
+      My research explores how different types of linguistic knowledge shape language production and processing and how language use, in turn, shapes linguistic knowledge. I am particularly interested in the relationship between spoken and written language and the implications of cross-modal interactions for theories of language processing and representation.
 
-        - Word-Formation
-        - Examens- und Forschungskolloquium
-        - First words and foreign accents: Learning a second language
-        - Making meaning measurable: Experimental Pragmatics
-        - Statistics for Beginners
-        - Words don't mean things (people do)
-    design:
-      columns: '1'
+      Drawing on usage-based and discriminative approaches to language and learning, I combine experimental research, corpus analyses and computational modelling.
+    button:
+      text: Curriculum Vitae
+      url: /cv/
+    headings:
+      about: About Me
+      education: Education
+      interests: Research Interests
+  design:
+    background:
+      gradient_mesh:
+        enable: true
+    name:
+      size: md
+    avatar:
+      size: medium
+      shape: circle
+- block: markdown
+  id: research
+  content:
+    title: Research
+    text: |-
+      My work centres on four interconnected areas: written language production and cross-modal processing; linguistic experience, learning and variation; lexical representation and computational modelling; and empirical pragmatics and multimodal communication.
+
+      [Research programme and projects →](/research/)
+  design:
+    columns: '1'
+- block: markdown
+  id: highlights
+  content:
+    title: Recent highlights
+    text: |-
+      - **October 2026:** My habilitation procedure in English Linguistics was formally opened at HHU. The thesis is entitled *Writing as a window into language production: The role of orthographic, phonological, and morphological information*.
+      - **April–September 2026:** Acting Professor of English Language and Linguistics (W3), HHU Düsseldorf.
+      - **2026:** Co-organised DGfS workshop on cross-modal language research and co-editing a special issue of *Zeitschrift für Sprachwissenschaft*.
+
+      [Academic service and funding →](/cv/)
+  design:
+    columns: '1'
+- block: markdown
+  id: papers
+  content:
+    title: Selected publications
+    text: |-
+      - Muschalik, J., Schmitz, D., Kakolu Ramarao, A. & Baer-Henney, D. (2025). Typing /s/—morphology between the keys? *Reading and Writing*, 38, 2025–2058. [DOI](https://doi.org/10.1007/s11145-024-10586-9)
+      - Muschalik, J. & Kunter, G. (2024). Do letters matter? The influence of spelling on acoustic duration. *Phonetica*, 81(2), 221–264. [DOI](https://doi.org/10.1515/phon-2023-0012)
+      - Muschalik, J. (2018). *Threatening in English: A mixed-method approach*. John Benjamins. [DOI](https://doi.org/10.1075/pbns.284)
+
+      [All publications and manuscripts →](/publications/)
+  design:
+    columns: '1'
+- block: markdown
+  id: teaching
+  content:
+    title: Teaching
+    text: |-
+      Research-based learning is central to my teaching. Since 2010, I have taught introductory lectures, advanced seminars, methods courses and workshops in English linguistics at BA and MA level.
+
+      **Current course (Winter 2026/27):** Multimodal Pragmatics.
+
+      [Teaching, supervision and course catalogue →](/teaching/)
+  design:
+    columns: '1'
 ---
