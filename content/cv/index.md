@@ -25,9 +25,9 @@ sections:
 
       ## Research funding
 
-      **DFG grant MU 4366/1-1 — €351,144** (October 2018–December 2023). Sole principal investigator, *Spelling, pronunciation and morphological structure*, as part of Research Unit FOR2373 *Spoken Morphology: Phonetics and phonology of complex words*. [GEPRIS](https://gepris.dfg.de/project/407162331/2?lang=en).
+      **DFG research grant (MU 4366/1-1)** (October 2018–December 2023). Sole principal investigator, *Spelling, pronunciation and morphological structure*. Individual research grant (Eigene Stelle) within DFG Research Unit FOR2373 *Spoken Morphology: Phonetics and phonology of complex words*. [GEPRIS](https://gepris.dfg.de/project/407162331/2?lang=en).
 
-      **COMEBACK — approximately €140,677** (September 2023–August 2025). Competitive re-entry grant from the HHU Equal Opportunities Office, covering two years of full-time research employment.
+      **COMEBACK research grant** (September 2023–August 2025). Competitive re-entry grant awarded by the HHU Equal Opportunities Office, funding two years of full-time postdoctoral research.
 
       ## Awards and academic service
 
