@@ -6,82 +6,85 @@ name:
   given: Julia
   family: Muschalik
 status:
-  icon: "👩🏻‍🔬"
-role: Linguist
-bio: Julia Muschalik is a postdoctoral researcher in [English Language and Linguistics at Heinrich Heine University Düsseldorf](https://www.anglistik3.hhu.de/), where she previously served as Acting Professor. Her research explores how linguistic knowledge shapes language production and processing across modalities and how experience and language use, in turn, shape linguistic knowledge and representation.
+  icon: 👩🏻‍🔬
+role: English Linguistics
+bio: Julia Muschalik is a postdoctoral researcher in English Linguistics at Heinrich Heine University Düsseldorf, where she served as Acting Professor (W3) from April to September 2026. Her research investigates language processing, linguistic variation and experience-based learning, with a particular focus on the relationship between writing and speech.
 affiliations:
-  - name: Heinrich-Heine-University Düsseldorf
-    url: https://www.anglistik3.hhu.de/team/detailseite-muschalik
+- name: Heinrich Heine University Düsseldorf
+  url: https://www.anglistik3.hhu.de/team/detailseite-muschalik
 links:
-  - icon: at-symbol
-    url: mailto:julia.muschalik@hhu.de
-    label: E-mail Me
-  - icon: academicons/google-scholar
-    url: https://scholar.google.com/citations?user=Cgk3EagAAAAJ
-  - icon: academicons/orcid
-    url: https://orcid.org/0000-0002-4829-7179
-  - icon: brands/bluesky
-    url: https://bsky.app/profile/jumus.bsky.social
-
+- icon: at-symbol
+  url: mailto:julia.muschalik@hhu.de
+  label: E-mail Me
+- icon: academicons/google-scholar
+  url: https://scholar.google.com/citations?user=Cgk3EagAAAAJ
+- icon: academicons/orcid
+  url: https://orcid.org/0000-0002-4829-7179
+- icon: brands/bluesky
+  url: https://bsky.app/profile/jumus.bsky.social
 interests:
-  - Written Language Production
-  - Speech and Writing
-  - Cross-modal Language Processing
-  - Experience and Learning
-  - Morphology
-  - Empirical Pragmatics
-  - Multimodal Communication
-
+- Written and Spoken Language Production
+- Cross-modal Language Processing
+- Linguistic Variation and Learning
+- Morphology and Lexical Representation
+- Empirical and Multimodal Pragmatics
 education:
-  - degree: PhD in English Linguistics
-    institution: Heinrich-Heine-University Düsseldorf
-    start: 2010-10-01
-    end: 2016-12-31
-    summary: |
-      Thesis title: *Threatening in English: Form and Function*. Predicate: summa cum laude.
-  - degree: Undergraduate studies in English
-    institution: University of Copenhagen
-    start: 2008-08-01
-    end: 2009-02-28
-  - degree: Magistra Artium (MA-equivalent) in German and English
-    institution: Heinrich-Heine-University Düsseldorf
-    start: 2004-10-01
-    end: 2010-09-30
+- degree: PhD in English Linguistics
+  institution: Heinrich-Heine-University Düsseldorf
+  start: 2010-10-01
+  end: '2016-07-05'
+  summary: 'Thesis title: *Threatening in English: Form and Function*. Predicate: summa cum laude.
 
+    '
+- degree: Undergraduate studies in English
+  institution: University of Copenhagen
+  start: 2008-08-01
+  end: 2009-02-28
+- degree: Magistra Artium (MA-equivalent) in German and English
+  institution: Heinrich-Heine-University Düsseldorf
+  start: 2004-10-01
+  end: 2010-09-30
 experience:
-  - role: Acting Professor of English Language and Linguistics
-    org: HHU Düsseldorf
-    start: 2026-04-01
-  - role: Postdoctoral researcher in English Language and Linguistics
-    org: HHU Düsseldorf
-    start: 2023-09-01
-  - role: Principal investigator, DFG project MU 4366/1-1
-    org: HHU Düsseldorf
-    start: 2021-02-01
-    end: 2023-12-31
-    summary: |
-      "Spelling, pronunciation and morphological structure" (DFG grant "Eigene Stelle" as part of DFG Research Unit FOR2373 "Spoken Morphology: Phonetics and phonology of complex words")
-  - role: Principal investigator, DFG project MU 4366/1-1
-    org: HHU Düsseldorf
-    start: 2018-10-01
-    end: 2020-04-30
-    summary: |
-      "Spelling, pronunciation and morphological structure" (DFG grant "Eigene Stelle" as part of DFG Research Unit FOR2373 "Spoken Morphology: Phonetics and phonology of complex words")
-  - role: Visiting researcher
-    org: Brooklyn Law School, NY
-    start: 2012-09-01
-    end: 2012-09-30
-    summary: |
-      Academic Advisor: Prof. L. M. Solan. Partially funded by the HHU Equal Opportunities Office.
-  - role: Research assistant in English Language and Linguistics
-    org: HHU Düsseldorf
-    start: 2010-10-01
-    end: 2016-08-31
+- role: Acting Professor of English Language and Linguistics (W3)
+  org: HHU Düsseldorf
+  start: 2026-04-01
+  end: '2026-09-30'
+- role: Postdoctoral researcher in English Language and Linguistics
+  org: HHU Düsseldorf
+  start: '2026-10-01'
+- role: Postdoctoral researcher in English Language and Linguistics
+  org: HHU Düsseldorf
+  start: '2023-09-01'
+  end: '2026-03-31'
+- role: Principal investigator, DFG project MU 4366/1-1
+  org: HHU Düsseldorf
+  start: 2021-02-01
+  end: 2023-12-31
+  summary: '"Spelling, pronunciation and morphological structure" (DFG grant "Eigene Stelle" as part of DFG Research Unit FOR2373 "Spoken Morphology: Phonetics and phonology of complex words")
 
+    '
+- role: Principal investigator, DFG project MU 4366/1-1
+  org: HHU Düsseldorf
+  start: 2018-10-01
+  end: 2020-04-30
+  summary: '"Spelling, pronunciation and morphological structure" (DFG grant "Eigene Stelle" as part of DFG Research Unit FOR2373 "Spoken Morphology: Phonetics and phonology of complex words")
+
+    '
+- role: Visiting researcher
+  org: Brooklyn Law School, NY
+  start: 2012-09-01
+  end: 2012-09-30
+  summary: 'Academic Advisor: Prof. L. M. Solan. Partially funded by the HHU Equal Opportunities Office.
+
+    '
+- role: Research associate in English Language and Linguistics
+  org: HHU Düsseldorf
+  start: 2010-10-01
+  end: '2017-08-31'
 languages:
-  - name: German
-    level: 5
-    label: Native
-  - name: English
-    level: 5
-    label: Near-native
+- name: German
+  level: 5
+  label: Native
+- name: English
+  level: 5
+  label: Near-native
