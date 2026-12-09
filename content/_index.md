@@ -12,7 +12,7 @@ sections:
 
       My research explores how different types of linguistic knowledge shape language production and processing and how language use, in turn, shapes linguistic knowledge. I am particularly interested in the relationship between spoken and written language and the implications of cross-modal interactions for theories of language processing and representation.
 
-      Drawing on usage-based and discriminative approaches to language and learning, I combine experimental research, corpus analyses and computational modelling.
+      Drawing on usage-based and discriminative approaches to language and learning, I combine experimental research, corpus analyses and computational modeling.
     button:
       text: Curriculum Vitae
       url: /cv/
@@ -34,7 +34,7 @@ sections:
   content:
     title: Research
     text: |-
-      My work centres on four interconnected areas: written language production and cross-modal processing; linguistic experience, learning and variation; lexical representation and computational modelling; and empirical pragmatics and multimodal communication.
+      My work centres on four interconnected areas: written language production and cross-modal processing; linguistic experience, learning and variation; lexical representation and computational modeling; and empirical pragmatics and multimodal communication.
 
       [Research programme and projects →](/research/)
   design:
@@ -44,8 +44,8 @@ sections:
   content:
     title: Recent highlights
     text: |-
-      - **October 2026:** My habilitation procedure in English Linguistics was formally opened at HHU. The thesis is entitled *Writing as a window into language production: The role of orthographic, phonological, and morphological information*.
-	- **September 2026 – Public Engagement:** Together with Simon David Stein and Julika Weber, I presented an interactive exhibition on language, identity and linguistic stereotyping at Düsseldorf’s Nacht der Wissenschaft, which attracted around 15,000 visitors.
+      - **October 2026:** My habilitation procedure in English Linguistics was formally opened at HHU. The thesis is entitled *Writing as a window into language production: The role of orthographic, phonological, and morphological information*.                                                                                                                                               
+      - **September 2026:** Together with Simon David Stein and Julika Weber, I presented an interactive exhibition on language, identity and linguistic stereotyping at Düsseldorf’s Nacht der Wissenschaft, which attracted around 15,000 visitors.
   [Our contribution](https://www.nachtderwissenschaft-duesseldorf.de/denken-wahrnehmen/sag-mir-wie-du-sprichst-und-ich-sag-dir-wer-du-bist) |
   [Event recap](https://www.nachtderwissenschaft-duesseldorf.de/rueckblick-2026)
       - **April–September 2026:** Acting Professor of English Language and Linguistics (W3), HHU Düsseldorf.
