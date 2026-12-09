@@ -46,7 +46,7 @@ sections:
     text: |-
       - **October 2026:** My habilitation procedure in English Linguistics was formally opened at HHU. The thesis is entitled *Writing as a window into language production: The role of orthographic, phonological, and morphological information*.
       - **September 2026:** Together with Simon David Stein and Julika Weber, I presented an interactive exhibition on language, identity and linguistic stereotyping at Düsseldorf’s Nacht der Wissenschaft, which attracted around 15,000 visitors.
-        [Our contribution](https://www.nachtderwissenschaft-duesseldorf.de/fileadmin/redaktion/ZUV/Abteilung_Kommunikation/NdW_2026/NdW2026_Programmheft_.pdf) · [Event recap](https://www.nachtderwissenschaft-duesseldorf.de/rueckblick-2026)
+        [Our contribution](https://www.nachtderwissenschaft-duesseldorf.de/fileadmin/redaktion/ZUV/Abteilung_Kommunikation/NdW_2026/NdW2026_Programmheft_.pdf#page=24) · [Event recap](https://www.nachtderwissenschaft-duesseldorf.de/rueckblick-2026)
       - **April–September 2026:** Acting Professor of English Language and Linguistics (W3), HHU Düsseldorf.
       - **2026:** Co-organised DGfS workshop on cross-modal language research and co-editing a special issue of *Zeitschrift für Sprachwissenschaft*.
       [Academic service and funding →](/cv/)
