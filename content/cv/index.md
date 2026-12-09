@@ -43,7 +43,23 @@ sections:
 
       ## Methods and tools
 
-      R, HTML, JavaScript; PCIbex, jsPsych, OpenSesame, PsychoPy, JATOS; Praat; corpus resources including English Corpora, CELEX, English Lexicon Project and AntConc. Quantitative data analysis, mixed-effects modelling, generalised additive models and discriminative learning.
+      **Statistical analysis and computational modelling**  
+      Regression modelling, mixed-effects models, generalised additive models (GAMs), Bayesian modelling, discriminative learning
+
+      **Experimental research**  
+      Behavioural experiments, keystroke logging, acoustic analysis, experimental design and stimulus development
+
+      **Corpus-based and qualitative research**  
+      Quantitative corpus analysis, pragmatic analysis, discourse analysis
+
+      **Programming and typesetting**  
+      R, Python, HTML, JavaScript, LaTeX
+
+      **Experimental and analytical software**  
+      PCIbex, jsPsych, OpenSesame, PsychoPy, JATOS, Praat, AntConc
+
+      **Corpora and lexical resources**  
+      English Corpora, CELEX, English Lexicon Project
 
       [Publications](/publications/) · [Teaching](/teaching/) · [Talks and posters](/events/)
   design:
