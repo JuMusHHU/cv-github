@@ -14,7 +14,7 @@ tags:
   - Orthography
   - Experience-based learning
   - Discriminative learning
-  - Computational modelling
+  - Computational modeling
   - Literacy
   - Psycholinguistics
 
