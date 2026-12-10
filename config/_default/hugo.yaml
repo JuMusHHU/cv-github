@@ -64,6 +64,11 @@ markup:
   _merge: deep
   highlight:
     lineNos: false
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    lineNos: false
 security:
   _merge: deep
 sitemap:
