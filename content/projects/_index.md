@@ -1,4 +1,4 @@
 ---
 title: Research projects
-view: compact
+view: list
 ---
