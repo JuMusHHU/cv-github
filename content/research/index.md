@@ -1,50 +1,56 @@
 ---
-title: Research
+title: Teaching
 type: landing
 sections:
 - block: markdown
   content:
-    title: Research
+    title: Teaching
     text: |-
-      My research investigates how different types of linguistic knowledge shape language production and processing and how language use, in turn, shapes linguistic knowledge. I am particularly interested in the implications of cross-modal interactions for theories of language processing and representation.
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:1.75rem; margin:0 0 2rem;">
+      <div style="flex:1 1 300px; min-width:0;">
+        <p style="margin:0 0 1rem;">I aim to equip students with a sound understanding of language as a system, a cognitive faculty and a means of social interaction. Research-based learning is central to my teaching: students learn to formulate research questions, work with linguistic data, evaluate evidence and develop their own empirical projects.</p>
+        <p style="margin:0 0 1rem;">Since 2010, I have taught a wide range of BA- and MA-level courses at Heinrich Heine University Düsseldorf, from large introductory lectures to advanced project-based seminars and methods workshops.</p>
+      </div>
+      <figure style="flex:0 1 240px; width:100%; max-width:240px; margin:0 auto;">
+      <img src="/uploads/teaching.webp" alt="Writing on a classroom poster about frequency and neighborhood effects" width="240" height="320" style="display:block; width:100%; height:auto; border-radius:8px; margin:0;" />
+      <figcaption style="font-size:0.85rem; text-align:center; margin-top:0.5rem;">Interactive, research-based teaching</figcaption>
+      </figure>
+      </div>
 
-      ## Writing and speech
+      ## Current teaching
 
-      I use cross-modal comparisons to investigate the architecture of language production. My work asks how orthographic, phonological and morphological information interact and how linguistic planning and motor execution are coordinated. Typing and handwriting provide complementary evidence to the speech signal.
+      **Winter 2026/27:** Multimodal Pragmatics (seminar).
 
-      - [Spelling, pronunciation and morphological structure](/projects/spoken-morphology/) — completed DFG project, 2018–2023.
-      - [Morphological processing in typing and handwriting](/projects/morphological-processing/) — ongoing research.
+      ## Teaching portfolio
 
-      ## Linguistic experience, learning and variation
+      **Foundations:** Introduction to English Language and Linguistics (Structure and Use), Syntax, Semantics, English Morpho-Syntax, Middle English and Word-Formation, Second-Language Acquisition.
 
-      I investigate how language users acquire and exploit distributional regularities, how task demands modulate their behaviour and how experience with different linguistic systems affects production. Current work examines morphographic spelling, variation in inflectional marking and the effects of non-native phonology on spelling.
+      **Research-oriented seminars:** Psycholinguistics, Morphology in Writing, Exploring the Spell–Speech Connection, First Words and Foreign Accents, Empirical, experimental and multimodal Pragmatics.
 
-      - [Morphographic spelling and cue competition](/projects/morphographic-spelling/)
-      - [Cross-linguistic influences on spelling](/projects/l2-spelling/)
-      - [Variation in inflectional marking](/projects/inflectional-variation/) — in development.
+      **Methods:** Statistics for Beginners and introductory Statistics workshops for applied linguists at BAEL (University of Bonn).
 
-      ## Lexical representation and computational modeling
+      **Interdisciplinary and applied teaching:** The Linguistics of Legal English, Language of Conflict, Corporate Communication, and The Language of Public Relations.
 
-      My research examines the organisation of the mental lexicon, including the extent to which orthographic and phonological representations interact. I use discriminative learning to model linguistic knowledge emerging from experience and experiments to test the predictions of computational models.
+      ## Teaching approach
 
-      - [Homophone processing in production and comprehension](/projects/homophone-processing/)
-      - [Bimodal language processing](/projects/bimodal-processing/)
+      I introduce theoretical concepts through the analysis of authentic language data and make empirical research accessible from the beginning of students’ studies. Advanced courses increasingly involve independent research projects, from study design and data collection to analysis and presentation. I integrate corpus resources, experiment-building tools, Praat, R and RStudio in my teaching.
 
-      ## Empirical pragmatics and multimodal communication
+      Methodological and digital literacy are particularly important in the context of generative AI. Students need to understand the assumptions and limitations of analytical procedures and critically evaluate their results, rather than treating methods as a black box. I aim to create an inclusive learning environment with transparent expectations and individual academic support.
 
-      My earlier work on threatening combined qualitative pragmatic analysis with quantitative corpus methods to investigate the form and function of speech acts. I continue to investigate pragmatic variation and the relationship between linguistic choices, social meaning and communicative context. My current interests also include multimodal communication.
+      ## Supervision
 
-      ## Habilitation
+      I supervise empirical BA and MA projects in English linguistics. My supervision experience currently includes 22 BA/MA theses as of August 2026. Research-based seminars have provided the starting point for several student research projects and final theses.
 
-      *Writing as a window into language production: The role of orthographic, phonological, and morphological information* (2026).
+      ## Teaching innovation and professional development
 
-      My cumulative habilitation examines whether writing provides independent evidence about the cognitive architecture of language production. Across five studies, I address the interaction of phonological and orthographic representations, the relationship between linguistic planning and motor execution and the adaptive nature of lexical representations. The thesis was submitted in August 2026; the habilitation procedure was formally opened on 20 October 2026. The procedure is ongoing.
+      I co-developed two interdisciplinary projects supported by the HHU Teaching Innovation Fund with Heidrun Dorgeloh and Ingrid-Charlotte Wolter:
 
-      ## Methods
+      - *English Language, Literature, and Culture in Professional Domains* (2013–2015).
+      - *The Marketplace of Words: Linguistics, Literature, and your Career* (2015–2016).
 
-      My empirical toolkit includes corpus linguistics, online behavioural experiments, keystroke logging, acoustic analysis, quantitative modeling (including mixed-effects regression and generalised additive models) and discriminative learning. I am committed to open and reproducible research.
+      I have completed training in professional teaching competence for higher education and multimedia e-learning and regularly take part in teaching-development workshops and peer observations.
 
-      [Research funding and academic service](/cv/) · [Publications](/publications/)
+      In 2018, I received the **[HEINE-FRAU Award](https://www.hhu.de/fileadmin/redaktion/Oeffentliche_Medien/Vertretungen_und_Beauftragte/Gleichstellungsbeauftragte/Bilder/Aktuelles/Heine-Frau_Heine-Mann_2018.pdf#page=30)** from the Central Equal Opportunities Office at HHU following a student nomination recognizing my commitment to teaching, mentoring and the professional relevance of my courses.
   design:
     columns: '1'
 ---
