@@ -18,7 +18,7 @@ sections:
       url: ""
     headings:
       about: About Me
-      education: Education
+      education: Academic Qualifications
       interests: Research Interests
   design:
     background:
