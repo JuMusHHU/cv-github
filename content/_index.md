@@ -13,9 +13,6 @@ sections:
       My research explores how different types of linguistic knowledge shape language production and processing and how language use, in turn, shapes linguistic knowledge. I am particularly interested in the relationship between spoken and written language and the implications of cross-modal interactions for theories of language processing and representation.
 
       Drawing on usage-based and discriminative approaches to language and learning, I combine experimental research, corpus analyses and computational modeling.
-    button:
-      text: Curriculum Vitae
-      url: /cv/
     headings:
       about: About Me
       education: Education
