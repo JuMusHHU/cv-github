@@ -3,7 +3,7 @@ title: 'Traces of morphological structure in handwriting: Evidence from word-fin
 date: 2026-12-09
 publication_types:
   - manuscript
-publication: "Manuscript in preparation"
+publication: "Manuscript under review"
 authors:
   - Julia Muschalik
   - Dominic Schmitz
