@@ -1,10 +1,10 @@
 ---
-title: Teaching
+title: Teaching & Supervision
 type: landing
 sections:
 - block: markdown
   content:
-    title: Teaching
+    title: Teaching & Supervision
     text: |-
       <div style="display:flex; flex-wrap:wrap; align-items:center; gap:1.75rem; margin:0 0 2rem;">
       <div style="flex:1 1 300px; min-width:0;">

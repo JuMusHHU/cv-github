@@ -67,7 +67,7 @@ sections:
 - block: markdown
   id: teaching
   content:
-    title: Teaching
+    title: Teaching & Supervision
     text: |-
       Research-based learning is central to my teaching. Since 2010, I have taught introductory lectures, advanced seminars, methods courses and workshops in English linguistics at BA and MA level.
 
