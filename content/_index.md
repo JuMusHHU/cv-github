@@ -36,7 +36,7 @@ sections:
     text: |-
       My work centres on four interconnected areas: written language production and cross-modal processing; linguistic experience, learning and variation; lexical representation and computational modeling; and empirical pragmatics and multimodal communication.
 
-      [Research programme and projects →](/research/)
+      [Research program and projects →](/research/)
   design:
     columns: '1'
 - block: markdown
