@@ -14,8 +14,8 @@ sections:
 
       Drawing on usage-based and discriminative approaches to language and learning, I combine experimental research, corpus analyses and computational modeling.
     button:
-      text: Curriculum Vitae
-      url: /cv/
+      text: ""
+      url: ""
     headings:
       about: About Me
       education: Education
