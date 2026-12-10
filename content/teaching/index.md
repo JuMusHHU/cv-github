@@ -6,9 +6,16 @@ sections:
   content:
     title: Teaching
     text: |-
-      I aim to equip students with a sound understanding of language as a system, a cognitive faculty and a means of social interaction. Research-based learning is central to my teaching: students learn to formulate research questions, work with linguistic data, evaluate evidence and develop their own empirical projects.
-
-      Since 2010, I have taught a wide range of BA- and MA-level courses at Heinrich Heine University Düsseldorf, from large introductory lectures to advanced project-based seminars and methods workshops.
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:1.75rem; margin:0 0 2rem;">
+      <div style="flex:1 1 300px; min-width:0;">
+        <p style="margin:0 0 1rem;">I aim to equip students with a sound understanding of language as a system, a cognitive faculty and a means of social interaction. Research-based learning is central to my teaching: students learn to formulate research questions, work with linguistic data, evaluate evidence and develop their own empirical projects.</p>
+        <p style="margin:0 0 1rem;">Since 2010, I have taught a wide range of BA- and MA-level courses at Heinrich Heine University Düsseldorf, from large introductory lectures to advanced project-based seminars and methods workshops.</p>
+      </div>
+      <figure style="flex:0 1 240px; width:100%; max-width:240px; margin:0 auto;">
+      <img src="/uploads/teaching.webp" alt="Writing on a classroom poster about frequency and neighborhood effects" width="240" height="320" style="display:block; width:100%; height:auto; border-radius:8px; margin:0;" />
+      <figcaption style="font-size:0.85rem; text-align:center; margin-top:0.5rem;">Interactive, research-based teaching</figcaption>
+      </figure>
+      </div>
 
       ## Current teaching
 
