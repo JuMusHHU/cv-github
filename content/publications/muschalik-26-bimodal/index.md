@@ -8,7 +8,7 @@ authors:
   - Ingo Plag
   - Jennifer Keller
   - Julia Muschalik
-abstract: "This study investigates the relationship between orthographic and phonological representations using discriminative learning networks. The models capture systematic differences in orthographic depth and predict reaction times in auditory word recognition."
+abstract: "Orthographic and phonological representations have long been recognized as two kinds of representation that are not independent of each other (e.g. Brysbaert 2022). The present study explores whether discriminative learning, as implemented in the Discriminative Lexicon Model (e.g. Baayen et al. 2019; Heitmeier et al. 2026) can be used to model the relationship between the two kinds of representation. The models we implemented are tested against well-known cases of shallow vs. deep orthography in English, and against behavioral data from auditory word recognition (taken from Türk & Domahs 2022). It is shown that measures from the discriminative networks align with insights from traditional studies of phonology-orthography relationships, and are able to predict reaction times in auditory word recognition."
 tags:
   - Discriminative learning
   - Cross-modal language processing
