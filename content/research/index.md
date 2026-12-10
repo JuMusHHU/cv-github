@@ -6,7 +6,7 @@ sections:
   content:
     title: Research
     text: |-
-      My research investigates how linguistic variation arises, how it is shaped by experience and learning and what this reveals about the organisation of linguistic knowledge. I combine controlled behavioural experiments, corpus analyses and computational modeling, with particular attention to written language productions.
+      My research investigates how different types of linguistic knowledge shape language production and processing and how language use, in turn, shapes linguistic knowledge. I am particularly interested in the implications of cross-modal interactions for theories of language processing and representation.
 
       ## Writing and speech
 
