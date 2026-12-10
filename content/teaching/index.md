@@ -39,7 +39,17 @@ sections:
 
       ## Supervision
 
-      I supervise empirical BA and MA projects in English linguistics. My supervision experience currently includes 22 BA/MA theses as of August 2026. Research-based seminars have provided the starting point for several student research projects and final theses.
+      ### Doctoral supervision
+
+      **Julika Weber** (second supervisor, ongoing)  
+      *Experience-based Second Language Acquisition of Phonological Categories*
+
+      ### BA and MA supervision
+
+      I supervise empirical BA and MA projects in English linguistics.
+      My supervision experience includes 22 BA and MA theses as of
+      August 2026. Research-based seminars have provided the starting
+      point for several student research projects and final theses.
 
       ## Teaching innovation and professional development
 
