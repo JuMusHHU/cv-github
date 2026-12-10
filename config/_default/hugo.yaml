@@ -27,6 +27,11 @@ cascade:
       kind: page
     outputs: [HTML, present]
 
+  - target:
+      kind: page
+    params:
+      reading_time: false
+
 ############################
 ## ADVANCED
 ############################
