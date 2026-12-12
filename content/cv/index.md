@@ -11,7 +11,7 @@ sections:
       ## Academic appointments
 
       - **ongoing:** Postdoctoral researcher in English Linguistics, HHU Düsseldorf.
-      - **April–September 2026:** Acting Professor of English Language and Linguistics (W3), HHU Düsseldorf; personnel and financial responsibility.
+      - **April–September 2026:** Acting Professor of English Language and Linguistics (W3), HHU Düsseldorf
       - **September 2023–March 2026:** Postdoctoral researcher, HHU Düsseldorf (COMEBACK grant, September 2023–August 2025).
       - **2018–2023:** Principal investigator, DFG research project MU 4366/1-1, Research Unit FOR2373.
       - **2010–2017:** Research associate in English Linguistics, HHU Düsseldorf.
